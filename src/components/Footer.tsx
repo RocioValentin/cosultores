@@ -2,6 +2,7 @@ import { Facebook, Twitter, Linkedin, Phone, Mail, MapPin, ChevronRight, Music2,
 import { Link } from "react-router-dom";
 import cormabalanza from "../assets/images/cormabalanza.jpeg";
 import WhatsappIcon from "../assets/images/whatsapp.png";
+import libroReclamaciones from "../assets/images/libro-de-reclamaciones.jpg";
 
 const Footer = () => {
   return (
@@ -51,14 +52,30 @@ const Footer = () => {
                 { label: "Inicio", href: "/" },
                 { label: "Servicios", href: "/servicios" },
                 { label: "Capacitaciones", href: "/capacitaciones" },
-                // { label: "Tienda", href: "/servicios" },
                 { label: "Contacto", href: "/contacto" },
+                { label: "Nosotros", href: "/nosotros" },
+                {
+                  label: "Libro de Reclamaciones",
+                  href: "https://forms.gle/vMsh5AFbeQUUx1i69",
+                  image: libroReclamaciones,
+                },
               ].map((link) => (
-                <li key={link.label}>
-                  <Link to={link.href} className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2">
-                    <ChevronRight size={14} className="text-primary" />
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-800 transition"
+                  >
+                    {link.image ? (
+                      <img
+                        src={link.image}
+                        alt=""
+                        className="w-20 h-20 object-contain"
+                      />
+                    ) : (
+                      <span>›</span>
+                    )}
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
