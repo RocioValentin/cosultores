@@ -22,30 +22,30 @@ import { Badge } from "@/components/ui/badge";
 // =========================================================================
 // 1. IMPORTA TUS IMÁGENES AQUÍ (Ejemplo)
 // =========================================================================
-import cursosMetro1 from "@/assets/images/cursos-Metrologia-y-Calibracion/1. Metrología Básica.png";
-import cursosMetro2 from "@/assets/images/cursos-Metrologia-y-Calibracion/2. Calibración y Trazabilidad Metrológica.png";
-import cursosMetro3 from "@/assets/images/cursos-Metrologia-y-Calibracion/3. Aseguramiento Metrológico.png";
-import cursosMetro4 from "@/assets/images/cursos-Metrologia-y-Calibracion/4. Estadística aplicada.png";
-import cursosMetro5 from "@/assets/images/cursos-Metrologia-y-Calibracion/5. Estimación de Incertidumbre.png";
-import cursosMetro6 from "@/assets/images/cursos-Metrologia-y-Calibracion/6. Validación de métodos calibración.png";
-import cursosMetro7 from "@/assets/images/cursos-Metrologia-y-Calibracion/7. Aseguramiento de la Validez de Resultados.png";
-import cursosMetro8 from "@/assets/images/cursos-Metrologia-y-Calibracion/8. Metrología y Acreditación de Laboratorio.png";
-import cursosMetro9 from "@/assets/images/cursos-Metrologia-y-Calibracion/9. Interpretación de Certificados de Calibración.png";
-import cursosMetro10 from "@/assets/images/cursos-Metrologia-y-Calibracion/10. Determinación de Intervalos de Calibración.png"
-import cursosMetro11 from "@/assets/images/cursos-Metrologia-y-Calibracion/11. Declaración de Conformidad bajo el Enfoque ISO 17025.png"
+import cursosMetro1 from "@/assets/images/cursos-Metrologia-y-Calibracion/1.MetrologiaBasica.png";
+import cursosMetro2 from "@/assets/images/cursos-Metrologia-y-Calibracion/2.CalibracionyTrazabilidadMetrologica.png";
+import cursosMetro3 from "@/assets/images/cursos-Metrologia-y-Calibracion/3.AseguramientoMetrologico.png";
+import cursosMetro4 from "@/assets/images/cursos-Metrologia-y-Calibracion/4.EstadisticaAplicada.png";
+import cursosMetro5 from "@/assets/images/cursos-Metrologia-y-Calibracion/5.EstimaciondeIncertidumbre.png";
+import cursosMetro6 from "@/assets/images/cursos-Metrologia-y-Calibracion/6.ValidacionDeMetodosCalibracion.png";
+import cursosMetro7 from "@/assets/images/cursos-Metrologia-y-Calibracion/7.AseguramientoDeLaValidezDeResultados.png";
+import cursosMetro8 from "@/assets/images/cursos-Metrologia-y-Calibracion/8.MetrologiaYAcreditacionDeLaboratorio.png";
+import cursosMetro9 from "@/assets/images/cursos-Metrologia-y-Calibracion/9.InterpretaciondeCertificadosdeCalibracion.png";
+import cursosMetro10 from "@/assets/images/cursos-Metrologia-y-Calibracion/10.DeterminaciondeIntervalosdeCalibracion.png"
+import cursosMetro11 from "@/assets/images/cursos-Metrologia-y-Calibracion/11.DeclaraciondeConformidadbajoelEnfoqueISO17025.png"
 
 
 //==========
 // Calibracion
 //===========
 
-import cursosCalibra1 from "@/assets/images/cursos-Calibración/1. Calibración de Balanzas Clase I y II.png";
-import cursosCalibra2 from "@/assets/images/cursos-Calibración/2. Calibración de Balanzas Clase III y IIII.png";
-import cursosCalibra3 from "@/assets/images/cursos-Calibración/3. Calibración de Pesas de Precisión.png";
-import cursosCalibra4 from "@/assets/images/cursos-Calibración/4. Calibración de Material Volumétrico de Vidrio y Plástico.png";
-import cursosCalibra5 from "@/assets/images/cursos-Calibración/5. Calibración de Medidores de pH y Conductividad.png";
-import cursosCalibra6 from "@/assets/images/cursos-Calibración/6. Calibración de Medios Isotermos.png"
-import cursosCalibra7 from "@/assets/images/cursos-Calibración/7. Calibración de Termómetros Digitales.png"
+import cursosCalibra1 from "@/assets/images/cursos-Calibracion/1.CalibraciondeBalanzasClaseIyII.png";
+import cursosCalibra2 from "@/assets/images/cursos-Calibracion/2.CalibraciondeBalanzasClaseIIIyIIII.png";
+import cursosCalibra3 from "@/assets/images/cursos-Calibracion/3.CalibraciondePesasdePrecision.png";
+import cursosCalibra4 from "@/assets/images/cursos-Calibracion/4.CalibraciondeMaterialVolumetricodeVidrioyPlastico.png";
+import cursosCalibra5 from "@/assets/images/cursos-Calibracion/5.CalibraciondeMedidoresdepHyConductividad.png";
+import cursosCalibra6 from "@/assets/images/cursos-Calibracion/6.CalibraciondeMediosIsotermos.png"
+import cursosCalibra7 from "@/assets/images/cursos-Calibracion/7.CalibraciondeTermometrosDigitales.png"
 
 //================
 // Analisis Instrumental
