@@ -11,6 +11,51 @@ import {
 import { Button } from "@/components/ui/button";
 import { useEffect } from "react";
 
+import programa1 from "@/assets/images/programas/1.ProgramaEspecializadoenAnalisisInstrumental.png";
+import programa2 from "@/assets/images/programas/2.ProgramaEspecializadoenMetrologia.png";
+import programa3 from "@/assets/images/programas/3.ProgramaEspecializadoCalibraciondeEquipos.png";
+import programa4 from "@/assets/images/programas/4.ProgramaEspecializadoenAnalisisAmbiental.png";
+import programa5 from "@/assets/images/programas/5.ProgramaMetrologiaAplicada.png";
+
+
+const programas = [
+  {
+    title: "1. Programa Especializado en Análisis Instrumental",
+    duration: "100 horas lectivas",
+    modality: "Virtual",
+    desc: "Domina las técnicas de análisis con estándares de calidad.",
+    image: programa1,
+  },
+  {
+    title: "2. Programa Especializado en Metrología",
+    duration: "100 horas lectivas",
+    modality: "Virtual",
+    desc: "Domina los principios y aplicaciones de la metrología moderna.",
+    image: programa2,
+  },
+  {
+    title: "3. Programa Especializado en Calibración de Equipos",
+    duration: "100 horas lectivas",
+    modality: "Virtual",
+    desc: "Asegura la precición de tus mediciones y el cumplimiento de la ISO/IEC 17025.",
+    image: programa3 ,
+  },
+  {
+    title: "4. Programa Especializado en Análisis Ambiental",
+    duration: "100 horas lectivas",
+    modality: "Virtual",
+    desc: "Análisis de agua y Calidad de aire.",
+    image: programa4,
+  },
+  {
+    title: "5. Programa Metrología Aplicada",
+    duration: "100 horas lectivas",
+    modality: "Virtual",
+    desc: "Fortalece tu competencia técnica.",
+    image: programa5,
+  },
+];
+
 const Capacitaciones = () => {
   const location = useLocation();
 
@@ -177,16 +222,43 @@ const Capacitaciones = () => {
             </div>
 
             <div className="mb-12">
-              <h3 className="text-2xl font-bold text-foreground mb-6">Programas Disponibles</h3>
-              <div className="grid md:grid-cols-3 gap-4">
-                {[
-                  { title: "Gestión de Calidad de Laboratorios", desc: "4 meses · Virtual sincrónico con sesiones prácticas presenciales." },
-                  { title: "Auditor Interno de Laboratorios", desc: "3 meses · Híbrido con talleres prácticos de auditoría." },
-                  { title: "Metrología Aplicada", desc: "5 meses · Presencial con prácticas en laboratorio." },
-                ].map((item, i) => (
-                  <div key={i} className="bg-card rounded-xl p-6 border border-border">
-                    <h4 className="font-bold text-foreground mb-2">{item.title}</h4>
-                    <p className="text-muted-foreground text-sm">{item.desc}</p>
+              <h3 className="text-2xl font-bold text-foreground mb-6">
+                Programas Disponibles
+              </h3>
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {programas.map((programa, i) => (
+                  <div
+                    key={i}
+                    className="bg-card rounded-xl overflow-hidden border border-border group hover:shadow-lg transition-shadow"
+                  >
+                    <div className="w-full h-80 md:h-96 bg-white flex items-center justify-center overflow-hidden">
+                      <img
+                        src={programa.image}
+                        alt={programa.title}
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+
+                    <div className="p-6">
+                      <h4 className="font-bold text-foreground text-lg mb-3">
+                        {programa.title}
+                      </h4>
+
+                      <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+                        {programa.desc}
+                      </p>
+
+                      <div className="flex flex-wrap gap-2">
+                        <span className="text-xs bg-secondary text-secondary-foreground rounded-full px-3 py-1">
+                          {programa.duration}
+                        </span>
+
+                        <span className="text-xs bg-secondary text-secondary-foreground rounded-full px-3 py-1">
+                          {programa.modality}
+                        </span>
+                      </div>
+                    </div>
                   </div>
                 ))}
               </div>

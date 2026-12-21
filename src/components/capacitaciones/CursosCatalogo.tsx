@@ -22,6 +22,10 @@ import { Badge } from "@/components/ui/badge";
 // =========================================================================
 // 1. IMPORTA TUS IMÁGENES AQUÍ (Ejemplo)
 // =========================================================================
+
+//==========
+// Metrologia
+//===========
 import cursosMetro1 from "@/assets/images/cursos-Metrologia-y-Calibracion/1.MetrologiaBasica.png";
 import cursosMetro2 from "@/assets/images/cursos-Metrologia-y-Calibracion/2.CalibracionyTrazabilidadMetrologica.png";
 import cursosMetro3 from "@/assets/images/cursos-Metrologia-y-Calibracion/3.AseguramientoMetrologico.png";
@@ -52,7 +56,13 @@ import cursosCalibra7 from "@/assets/images/cursos-Calibracion/7.CalibraciondeTe
 //================
 
 import cursosAnalisis1 from "@/assets/images/cursos-Analisis/GC.png"
-import cursosAnalisis2 from "@/assets/images/cursos-Analisis/HPLC.png"
+import cursosAnalisis2 from "@/assets/images/cursos-Analisis/HPLC-banner.png"
+
+//==========
+// Normas
+//===========
+
+import cursosNorma1 from "@/assets/images/normas/1.InterpretaciondelaNormaISOIEC17025.png"
 
 // import imgBalanzas1 from "@/assets/cursos/balanzas-clase-1-2.jpg";
 // import imgIso17025 from "@/assets/cursos/iso-17025.jpg";
@@ -83,7 +93,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Comprende los principios fundamentales de medición, unidades, errores, trazabilidad y gestión metrológica para garantizar resultados confiables en laboratorios e industrias.",
     badge: "Nuevo curso",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro1,
   },
   {
@@ -96,7 +106,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Aprende a interpretar certificados de calibración, gestionar la trazabilidad metrológica y asegurar la confiabilidad de los equipos de medición.",
     badge: "Nuevo curso",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro2,
   },
   {
@@ -109,7 +119,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Desarrolla programas de aseguramiento metrológico para optimizar el desempeño de los equipos, reducir riesgos y cumplir requisitos normativos.",
     badge: "Nuevo curso",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro3,
   },
   {
@@ -122,7 +132,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Aplica conceptos estadísticos esenciales para el análisis de datos, control de procesos y cumplimiento de los requisitos técnicos de la norma ISO/IEC 17025.",
     badge: "Nuevo curso",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro4,
   },
   {
@@ -135,7 +145,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Aprende a estimar, evaluar y reportar la incertidumbre de medición utilizando la Guía GUM y métodos estadísticos reconocidos internacionalmente.",
     badge: "Más solicitado",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro5,
   },
   {
@@ -148,7 +158,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Conoce los criterios y herramientas para demostrar la confiabilidad, exactitud y aptitud de los métodos utilizados en procesos de calibración.",
     badge: "Nuevo curso",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro6,
   },
   {
@@ -161,7 +171,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Implementa estrategias de seguimiento, análisis de tendencias y controles de calidad para garantizar resultados técnicamente válidos y confiables.",
     badge: "Nuevo curso",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro7,
   },
   {
@@ -174,7 +184,7 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Conoce los principios de la metrología y su importancia en la acreditación de laboratorios, asegurando la trazabilidad, confiabilidad y competencia técnica de los resultados de medición.",
     badge: "Nuevo curso",
-    destacado: true,
+    destacado: false,
     imagen: cursosMetro8,
   },
   {
@@ -544,7 +554,8 @@ const cursosData: Curso[] = [
     fecha_inicio: "2026-04-25",
     duracion: "4 semanas",
     descripcion: "Aprende a separar, identificar y cuantificar compuestos en muestras complejas mediante cromatografía líquida de alta eficiencia.",
-    badge: "Nuevo curso",
+    badge: "Más solicitado",
+    destacado: true,
     imagen: cursosAnalisis2,
   },
   {
@@ -682,6 +693,8 @@ const cursosData: Curso[] = [
     duracion: "4 semanas",
     descripcion: "Comprende los requisitos de competencia para laboratorios de ensayo y calibración, facilitando su implementación, acreditación y cumplimiento eficaz.",
     badge: "Más solicitado",
+    destacado: true,
+    imagen: cursosNorma1,
   },
   {
     id: 53,
@@ -992,12 +1005,12 @@ const CursosCatalogo = () => {
                 >
                   {/* Contenedor de imagen (solo se muestra si el curso tiene la propiedad `imagen`) */}
                   {curso.imagen && (
-                    <div className="w-full h-48 overflow-hidden bg-muted">
+                    <div className="w-full h-96 md:h-[550px]  overflow-hidden bg-white flex items-center justify-center">
                       <img
                         src={curso.imagen}
                         alt={curso.titulo}
                         loading="lazy"
-                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        className="w-full h-full object-contain"
                       />
                     </div>
                   )}
