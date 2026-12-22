@@ -54,26 +54,13 @@ const Footer = () => {
                 { label: "Capacitaciones", href: "/capacitaciones" },
                 { label: "Contacto", href: "/contacto" },
                 { label: "Nosotros", href: "/nosotros" },
-                {
-                  label: "Libro de Reclamaciones",
-                  href: "https://forms.gle/vMsh5AFbeQUUx1i69",
-                  image: libroReclamaciones,
-                },
               ].map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
                     className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-800 transition"
                   >
-                    {link.image ? (
-                      <img
-                        src={link.image}
-                        alt=""
-                        className="w-20 h-20 object-contain"
-                      />
-                    ) : (
-                      <span>›</span>
-                    )}
+                   <span>›</span>
                     {link.label}
                   </a>
                 </li>
@@ -184,6 +171,12 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="border-t border-border pt-8">
+          <div className="flex justify-center">
+            <a href="https://forms.gle/vMsh5AFbeQUUx1i69" target="_blank" rel="noopener noreferrer">
+              <img src={libroReclamaciones} alt="" className="w-20 h-20 object-contain"/>
+            </a>
+          </div>
+
           <p className="text-center text-muted-foreground text-sm italic">
             Copyright {new Date().getFullYear()}. Corma Consultores. All Rights Reserved.
           </p>

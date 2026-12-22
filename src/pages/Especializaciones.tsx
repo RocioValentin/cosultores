@@ -200,7 +200,7 @@ const Especializaciones = () => {
                   <span className="border-b-4 border-white">especializarte</span> al máximo nivel?
                 </h2>
                 <div className="flex flex-wrap gap-4">
-                  <Link to="/contacto">
+                  <Link to="https://wa.me/51906993769" target="_blank" rel="noopener noreferrer">
                     <Button className="bg-[#7cb93e] hover:bg-[#6aa832] text-white rounded-full px-6 py-3 h-auto font-medium">
                       Solicitar información
                       <div className="ml-2 w-6 h-6 bg-white/20 rounded-full flex items-center justify-center">

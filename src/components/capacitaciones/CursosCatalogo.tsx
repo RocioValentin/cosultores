@@ -79,6 +79,7 @@ interface Curso {
   badge: string;
   imagen?: string;
   destacado?: boolean;
+  imagenVertical?: boolean;
 }
 
 const cursosData: Curso[] = [
@@ -95,6 +96,7 @@ const cursosData: Curso[] = [
     badge: "Nuevo curso",
     destacado: false,
     imagen: cursosMetro1,
+    imagenVertical: false,
   },
   {
     id: 2,
@@ -557,6 +559,7 @@ const cursosData: Curso[] = [
     badge: "Más solicitado",
     destacado: true,
     imagen: cursosAnalisis2,
+    imagenVertical: true,
   },
   {
     id: 41,
@@ -695,6 +698,7 @@ const cursosData: Curso[] = [
     badge: "Más solicitado",
     destacado: true,
     imagen: cursosNorma1,
+    imagenVertical: true
   },
   {
     id: 53,
@@ -1003,17 +1007,26 @@ const CursosCatalogo = () => {
                   key={curso.id}
                   className={`group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-lg transition-all duration-300 border-l-4 ${accent} flex flex-col ${isFinished ? "opacity-75" : ""}`}
                 >
-                  {/* Contenedor de imagen (solo se muestra si el curso tiene la propiedad `imagen`) */}
-                  {curso.imagen && (
-                    <div className="w-full h-96 md:h-[550px]  overflow-hidden bg-white flex items-center justify-center">
-                      <img
-                        src={curso.imagen}
-                        alt={curso.titulo}
-                        loading="lazy"
-                        className="w-full h-full object-contain"
-                      />
-                    </div>
-                  )}
+{curso.imagen && (
+  <div
+    className={`w-full overflow-hidden bg-white flex items-center justify-center ${
+      curso.imagenVertical
+        ? "h-96 md:h-[550px]"
+        : "h-auto"
+    }`}
+  >
+    <img
+      src={curso.imagen}
+      alt={curso.titulo}
+      loading="lazy"
+      className={`${
+        curso.imagenVertical
+          ? "w-full h-full object-contain"
+          : "w-full h-auto object-contain"
+      }`}
+    />
+  </div>
+)}
 
                   <div className="p-6 flex flex-col flex-1">
                     <div className="flex items-center justify-between mb-4">
@@ -1047,7 +1060,7 @@ const CursosCatalogo = () => {
                         <span>{curso.categoria}</span>
                       </div>
                     </div>
-                    <Link to="/contacto">
+                    <Link to="https://wa.me/51906993769" target="_blank" rel="noopener noreferrer">
                       <Button
                         className={`w-full rounded-xl h-11 font-medium ${
                           isFinished

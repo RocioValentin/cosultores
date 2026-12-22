@@ -269,7 +269,7 @@ const Capacitaciones = () => {
             <CardsGrid items={caracteristicasProgramas} />
 
             <div className="mt-12 text-center">
-              <Link to="/contacto">
+              <Link to="https://wa.me/51906993769" target="_blank" rel="noopener noreferrer">
                 <Button className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 py-4 h-auto font-medium text-lg">
                   Solicitar Información del Programa
                   <ArrowUpRight className="ml-2 w-5 h-5" />
