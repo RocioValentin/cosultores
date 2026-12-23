@@ -16,6 +16,7 @@ import programa2 from "@/assets/images/programas/2.ProgramaEspecializadoenMetrol
 import programa3 from "@/assets/images/programas/3.ProgramaEspecializadoCalibraciondeEquipos.png";
 import programa4 from "@/assets/images/programas/4.ProgramaEspecializadoenAnalisisAmbiental.png";
 import programa5 from "@/assets/images/programas/5.ProgramaMetrologiaAplicada.png";
+import nosotros from "@/assets/images/NOSOTROS_paginaweb.png";
 
 
 const programas = [
@@ -76,7 +77,7 @@ const Capacitaciones = () => {
   const capacitacionCards = [
     { id: "cursos", icon: BookOpen, title: "Cursos", description: "Capacitación técnica práctica" },
     { id: "programas", icon: Layers, title: "Programas", description: "Formación integral estructurada" },
-    { id: "especializaciones", icon: Award, title: "Especializaciones", description: "Formación avanzada de élite" },
+    // { id: "especializaciones", icon: Award, title: "Especializaciones", description: "Formación avanzada de élite" },
   ];
 
   const modalidadesCursos = [
@@ -158,7 +159,7 @@ const Capacitaciones = () => {
             </p>
 
             {/* Clickable Cards */}
-            <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
               {capacitacionCards.map((card) => (
                 <button
                   key={card.id}
@@ -280,7 +281,7 @@ const Capacitaciones = () => {
         </section>
 
         {/* ═══════ ESPECIALIZACIONES ═══════ */}
-        <section id="especializaciones" className="scroll-mt-24 py-16 md:py-24 bg-secondary/50">
+        {/* <section id="especializaciones" className="scroll-mt-24 py-16 md:py-24 bg-secondary/50">
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-start mb-12">
               <div>
@@ -329,7 +330,7 @@ const Capacitaciones = () => {
               </Link>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* CTA Final */}
         <section className="relative bg-gradient-to-br from-[hsl(var(--primary-dark))] via-[hsl(var(--primary))] to-[hsl(var(--primary-dark))] py-16 md:py-24">
@@ -343,7 +344,7 @@ const Capacitaciones = () => {
                   <span className="border-b-4 border-white">capacitar</span> a tu equipo?
                 </h2>
                 <div className="flex flex-wrap gap-4">
-                  <Link to="/contacto">
+                  <Link to="https://wa.me/51906993769">
                     <Button className="bg-accent hover:bg-accent/90 text-white rounded-full px-6 py-3 h-auto font-medium">
                       Contáctanos
                       <div className="ml-2 w-6 h-6 bg-white/20 rounded-full flex items-center justify-center">
@@ -361,11 +362,11 @@ const Capacitaciones = () => {
                   </Link>
                 </div>
               </div>
-              <div className="flex justify-center md:justify-end">
+              <div className="hidden lg:flex justify-end">
                 <img
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=500&fit=crop"
+                  src={nosotros}
                   alt="Equipo de capacitación"
-                  className="rounded-lg max-w-[300px] md:max-w-[350px]"
+                  className="rounded-xl"
                 />
               </div>
             </div>

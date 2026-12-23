@@ -32,7 +32,7 @@ const navItems: NavItem[] = [
     dropdown: [
       { label: "Cursos", href: "/capacitaciones#cursos" },
       { label: "Programas", href: "/capacitaciones#programas" },
-      { label: "Especializaciones", href: "/capacitaciones#especializaciones" },
+      // { label: "Especializaciones", href: "/capacitaciones#especializaciones" },
     ],
   },
   // { label: "Tienda", href: "/servicios" },

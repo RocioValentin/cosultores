@@ -248,7 +248,7 @@ const Nosotros = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl lg:text-5xl font-heading text-primary-foreground leading-tight">
-                ¿Empezamos a <span className="text-accent font-bold">ACREDITAR</span> tu laboratorio?
+                ¿Empezamos a <span className="text-accent font-bold">IMPLEMENTAR</span> tu laboratorio?
               </h2>
               <div className="flex flex-wrap gap-4 mt-8">
                 <a

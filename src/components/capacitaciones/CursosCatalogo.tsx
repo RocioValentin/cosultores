@@ -1011,7 +1011,7 @@ const CursosCatalogo = () => {
   <div
     className={`w-full overflow-hidden bg-white flex items-center justify-center ${
       curso.imagenVertical
-        ? "h-96 md:h-[550px]"
+        ? "w-full h-full object-contain"
         : "h-auto"
     }`}
   >

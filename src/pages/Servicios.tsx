@@ -11,6 +11,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import nosotros from "@/assets/images/NOSOTROS_paginaweb.png";
 
 const Servicios = () => {
   const location = useLocation();
@@ -312,7 +313,7 @@ const Servicios = () => {
                   laboratorio al <span className="border-b-4 border-white">siguiente nivel</span>?
                 </h2>
                 <div className="flex flex-wrap gap-4">
-                  <Link to="/contacto">
+                  <Link to="https://wa.me/51906993769">
                     <Button className="bg-accent hover:bg-accent/90 text-white rounded-full px-6 py-3 h-auto font-medium">
                       Contáctanos
                       <div className="ml-2 w-6 h-6 bg-white/20 rounded-full flex items-center justify-center">
@@ -331,7 +332,7 @@ const Servicios = () => {
                 </div>
               </div>
               <div className="flex justify-center md:justify-end">
-                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=500&fit=crop" alt="Profesional de laboratorio" className="rounded-lg max-w-[300px] md:max-w-[350px]" />
+                <img src={nosotros} alt="Profesional de laboratorio" className="rounded-xl" />
               </div>
             </div>
           </div>
