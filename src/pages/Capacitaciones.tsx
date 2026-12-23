@@ -208,7 +208,7 @@ const Capacitaciones = () => {
               <div>
                 <span className="text-accent font-semibold uppercase tracking-widest text-sm">02</span>
                 <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-2 leading-tight">
-                  Programas
+                  Programas Especializados
                 </h2>
               </div>
               <div>
