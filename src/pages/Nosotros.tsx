@@ -13,29 +13,45 @@ import { useToast } from "@/hooks/use-toast";
 import slideImage1 from "../assets/images/carrusel1.jpg";
 import nosotros from "../assets/images/NOSOTROS_paginaweb.png";
 
+import sector1 from "../assets/images/nosotros/sectorambiental.jpeg";
+import sector2 from "../assets/images/nosotros/sectorindustrial.jpeg";
+import sector3 from "../assets/images/nosotros/seguridadysalud.jpeg";
+import sector4 from "../assets/images/nosotros/salud.jpeg";
+import sector5 from "../assets/images/nosotros/industriaalimentaria.jpeg";
+import sector6 from "../assets/images/nosotros/industriafarma.jpeg";
+
 const industries = [
   {
-    title: "Industria Farmacéutica",
-    image: "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=400&h=300&fit=crop",
+    title: "Sector Ambiental",
+    image: sector1,
+  },
+  {
+    title: "Sector Industrial",
+    image: sector2,
+  },
+  {
+    title: "Seguridad y salud en el trabajo",
+    image: sector3,
+  },
+  {
+    title: "Sector salud",
+    image: sector4,
   },
   {
     title: "Industria Alimentaria",
-    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&h=300&fit=crop",
+    image: sector5,
   },
   {
-    title: "Industria Energética",
-    image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400&h=300&fit=crop",
-  },
-  {
-    title: "Industria Médica",
-    image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=400&h=300&fit=crop",
+    title: "Industria Farmacéutica",
+    image: sector6,
   },
 ];
 
 const missionValues = [
-  "Compromiso: Estamos dedicados a satisfacer las necesidades de nuestros clientes y superar sus expectativas.",
-  "Innovación: Incorporamos las últimas tecnologías y metodologías para ofrecer soluciones avanzadas.",
-  "Calidad: Aseguramos un alto nivel de calidad en todos nuestros proyectos.",
+  "Compromiso: Trabajamos con responsabilidad, profesionalismo y dedicación, comprendiendo las necesidades de cada cliente y brindando soluciones orientadas a alcanzar sus objetivos.",
+  "Excelencia: Promovemos los más altos estándares de calidad en nuestros servicios, mediante el conocimiento técnico, las buenas prácticas y la mejora continua.",
+  "Integridad: Actuamos con ética, transparencia e imparcialidad, construyendo relaciones profesionales basadas en la confianza y el respeto.",
+  "Conocimiento Técnico: Fomentamos el desarrollo y la transferencia de conocimientos especializados, contribuyendo al fortalecimiento de las competencias profesionales y organizacionales."
 ];
 
 const teamValues = [
@@ -124,12 +140,21 @@ const Nosotros = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
               <h2 className="text-3xl lg:text-4xl font-heading font-bold text-foreground leading-tight">
-                Ofrecemos servicios especializados asegurando la excelencia operativa y el cumplimiento normativo.
+                Impulsamos la calidad, la competencia técnica y la excelencia en los laboratorios.
               </h2>
             </div>
             <div>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                Corma Consultores brinda soluciones integrales y personalizadas para laboratorios de ensayo, calibración y clínico. Con un equipo de expertos altamente capacitados en diversas disciplinas y años de experiencia en el sector, que cumplen con los más altos estándares de calidad, asegurando la excelencia operativa y el cumplimiento normativo de nuestros clientes.
+                CORMA Consultores es una empresa especializada en consultoría, asesoría técnica y capacitación para laboratorios de ensayo, calibración y clínicos.
+              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mt-4">
+                Brindamos servicios orientados al fortalecimiento de la competencia técnica, la implementación y mejora de sistemas de gestión, así como al cumplimiento de los requisitos de la norma NTP-ISO/IEC 17025 y otros estándares aplicables al sector.
+              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mt-4">
+                Contamos con profesionales especializados y experiencia en el ámbito de la calidad, la metrología y los procesos analíticos, lo que nos permite desarrollar soluciones técnicas adaptadas a las necesidades de cada organización.
+              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed mt-4">
+                Trabajamos junto a nuestros clientes para optimizar sus procesos, fortalecer sus capacidades y promover una cultura de calidad, confiabilidad y mejora continua.
               </p>
             </div>
           </div>
@@ -138,6 +163,14 @@ const Nosotros = () => {
 
       {/* Industries Carousel */}
       <section className="py-8 lg:py-16 bg-background">
+        <div className="container-section text-center mb-10">
+          <span className="text-primary font-semibold uppercase tracking-wider text-sm">
+            NUESTROS SECTORES Y ÁREAS DE ESPECIALIZACIÓN
+          </span>
+          <h2 className="text-3xl lg:text-4xl font-bold text-foreground mt-3">
+            Soluciones técnicas para diferentes sectores productivos y de servicios.
+          </h2>
+        </div>
         <div className="container-section">
           <div className="relative">
             <button
@@ -193,7 +226,8 @@ const Nosotros = () => {
                 Misión e identidad
               </h2>
               <p className="text-muted-foreground mb-8 leading-relaxed">
-                Nuestra misión es asegurar resultados confiables y precisos en cada proyecto. De esta manera impulsar la excelencia operativa y el cumplimiento normativo de nuestros clientes.
+                Contribuir al fortalecimiento de la calidad, la competencia técnica y la confiabilidad de los procesos en laboratorios y organizaciones de diversos sectores, mediante servicios especializados de consultoría, asesoría y capacitación. Promovemos la mejora continua, el desarrollo de capacidades y el cumplimiento de los requisitos normativos aplicables, generando valor y confianza para nuestros clientes.
+
               </p>
               <div className="space-y-4">
                 {missionValues.map((value, index) => (
@@ -205,6 +239,18 @@ const Nosotros = () => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Vision Section */}
+      <section className="py-16 lg:py-24 bg-background">
+        <div className="container-section text-center">
+          <h2 className="text-3xl lg:text-4xl font-heading font-bold text-foreground mt-2 mb-6">
+            Nuestra Visión
+          </h2>
+          <p className="text-muted-foreground mb-8 leading-relaxed max-w-3xl mx-auto">
+            Ser una empresa consultora referente en servicios especializados de calidad, metrología y gestión técnica, reconocida por su excelencia profesional, capacidad de innovación y contribución al fortalecimiento de laboratorios y organizaciones a nivel nacional e internacional.
+          </p>
         </div>
       </section>
 
